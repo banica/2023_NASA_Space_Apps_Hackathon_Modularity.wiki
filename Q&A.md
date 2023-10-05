@@ -6,3 +6,15 @@
 ## 2. Join the Team
 
 ![Screenshot from 2023-10-05 15-28-26](https://github.com/banica/2023_NASA_Hackathon/assets/350429/e10a9fc6-808a-44e2-bd68-f23c061f3e7e)
+
+## 3. Project Management Tool
+
+## 4. Tools that we use
+
+## 5. Team Members
+
+- Marian Banica
+- Ola Sawicka Green
+- Adrian Buzatu
+- Georgian Ciurdas
+- Luiza Gao
