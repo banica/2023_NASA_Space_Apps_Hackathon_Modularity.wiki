@@ -13,8 +13,9 @@
 
 ## 5. Team Members
 
-- Marian Banica
+
 - Ola Sawicka Green
 - Adrian Buzatu
 - Georgian Ciurdas
 - Luiza Gao
+- Marian Banica
