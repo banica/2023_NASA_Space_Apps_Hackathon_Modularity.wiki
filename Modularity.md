@@ -1,8 +1,12 @@
-Team Members:
+## Team Members
 
-* Adrian Buzatu
-* Georgiana Ciurdas
-* Marian Banica
+
+- Ola Sawicka Green
+- Adrian Buzatu
+- Georgian Ciurdas
+- Luiza Gao
+- Marian Banica
+
 
 Our Team on NASA Space Challenge Website
 
