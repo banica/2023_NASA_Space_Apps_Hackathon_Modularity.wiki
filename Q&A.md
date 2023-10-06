@@ -11,3 +11,7 @@
 
 ## 4. Tools that we use
 
+Microsoft 365 E5
+analytics@plan.eu.org
+O7y3I=oO&3m"
+
