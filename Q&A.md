@@ -11,11 +11,3 @@
 
 ## 4. Tools that we use
 
-## 5. Team Members
-
-
-- Ola Sawicka Green
-- Adrian Buzatu
-- Georgian Ciurdas
-- Luiza Gao
-- Marian Banica
