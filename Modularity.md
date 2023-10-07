@@ -2,7 +2,7 @@
 
 1. [Adrian Buzatu](http://adrianbuzatu.com/overview.html) | Former Researher@CERN, Geneve and FermiLab (Canada) | Data Scientist | Working in the team that won the Nobel Prize for Physics in 2013  | https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics 
 
-2. [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/)| Former Executive Communication Manager in Asia (including Malaysia, Mynammar,Cambodia and Kazahstan) | Co-Organizer of 2023, [Automatica, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
+2. [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/) | Former Executive Communication Manager in Asia (including Malaysia, Mynammar,Cambodia and Kazahstan) | Co-Organizer of 2023, [Automatica, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
 
 3. [Georgiana Ciurdas](https://www.linkedin.com/in/georgiana-ciurda%C8%99-9472b981/) | Executive Data Analyst | Former Associate Data Analyst| Focus on Getting Results from Data |
 
