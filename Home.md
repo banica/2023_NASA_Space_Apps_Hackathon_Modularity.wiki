@@ -1,9 +1,7 @@
 2023 NASA Space Apps Challenge
 
 
-## New Message
-
-Hi there! You have a new message from Space Apps.
+## 1. New Message. Hi there! You have a new message from Space Apps.
 
 New Message from Space Apps: T-Minus 4 days 🚀 Time to Choose Your Challenge + Find a Team!
 
@@ -56,7 +54,7 @@ Check in with your Local Lead ✅
 
 Depending on which Local Event you have chosen, there may be special events or pre-hackathon activities planned by your Local Lead. Be sure to check your [Local Event page](https://mandrillapp.com/track/click/15045251/www.spaceappschallenge.org?p=eyJzIjoid0JaNDlsd2RyUzM2Tl9QVWQzVkVTbHJSQU5VIiwidiI6MSwicCI6IntcInVcIjoxNTA0NTI1MSxcInZcIjoxLFwidXJsXCI6XCJodHRwczpcXFwvXFxcL3d3dy5zcGFjZWFwcHNjaGFsbGVuZ2Uub3JnXFxcLzIwMjNcXFwvbG9jYXRpb25zXFxcL1wiLFwiaWRcIjpcIjkzODc3MDM4MWFjZTRkMjc4NDljMTIwMGVlZGYxZmYzXCIsXCJ1cmxfaWRzXCI6W1wiYzZiZDU5NWQxN2JhZjExYTZkM2E5YTQ1M2NhM2UxZGVlZDNmOTA0Y1wiXX0ifQ) for updates!
 
-## Hi there! You have a new message from Space Apps.
+## 2. Hi there! You have a new message from Space Apps.
 
 
 Join us for the Welcome to Space Apps 2023 live premiere happening at 5 PM EST / 9 PM UTC
