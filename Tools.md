@@ -30,4 +30,6 @@ https://www.jetadmin.io/ (Graphics)
 
 https://docs.google.com/presentation/d/e/2PACX-1vSuo3dzf_Gk-vCwVI_F_wzPqzmx1v6PlissDDgnke5YRvvHsrKLKKzWVdl4OUuzt3XryfUq7AcYpEva/pub?start=false&loop=false&delayms=3000 (Google Slides)
 
+https://docs.google.com/document/d/e/2PACX-1vSuAruRpFInhsxuwv0hCRRmO_LZMXZLygqWhTheEg1eYv8vULfFyqsNXdZW7Odam44tvX2k0Wa_bKNe/pub (Google Docs)
+
 
