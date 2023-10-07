@@ -15,7 +15,7 @@
 
 ## Github
 
-![image](https://github.com/banica/2023_NASA_Hackathon/assets/350429/d1b09346-6407-4dbe-be21-4377c47e7b3d)
+
 
 
 
