@@ -1,7 +1,7 @@
 ## Team Members
 
-- [Adrian Buzatu](https://adrianbuzatu.com) | Former Researher@CERN, Geneve and FermiLab (Canada) | Data Scientist | Working in the team that won the Nobel Prize for Physics in 2013  | https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics 
-- Ola Sawicka Green |
+- [Adrian Buzatu](http://adrianbuzatu.com/overview.html) | Former Researher@CERN, Geneve and FermiLab (Canada) | Data Scientist | Working in the team that won the Nobel Prize for Physics in 2013  | https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics 
+- [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/)| Former Executive Manager in South Asia | Co-Organizer of 2023, [Automatica, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
 
 - Georgian Ciurdas
 - Marian Banica
