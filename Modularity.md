@@ -48,3 +48,11 @@ N/A
 N/A
 ### 7. References
 N/A
+
+## Checklist
+
+✅Has your team cited all the sources used in the project?
+✅Has your team created a project demo that fulfills the necessary requirements?
+✅Has your team ensured all videos and documents in the project are linked to an external source and ensured these links are publicly accessible?
+✅Does the team’s project incorporate data or resources from NASA?
+✅Has your team filled out the Project Submission page, agr
