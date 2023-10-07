@@ -24,5 +24,6 @@ https://www.jetadmin.io/ (Graphics)
 2. https://www.kitmanlabs.com/platform/performance-medicine (High Performance Athlete Software)
 3. https://www.spiideo.com/spiideo-perform 
 4. https://www.athletemonitoring.com/
+5. https://cardiomedive.eu/#/ (Bucharest)
 
 
