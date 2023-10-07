@@ -1,4 +1,6 @@
-1. Aurora Simionescu (astrophysician) https://aurorasimionescu.wordpress.com/
+1. Aurora Simionescu (astrophysician) 
+- https://aurorasimionescu.wordpress.com/
+- https://www.youtube.com/watch?v=_ZeiVodk6lE
 2. Dorin Prunariu (astronaut) https://en.wikipedia.org/wiki/Dumitru_Prunariu
 3. Mircea Dragota https://www.linkedin.com/in/mircea-ioan-dragota-656019135/?originalSubdomain=ro (ios Developer)
 4. Cosmin Radu (water polo) https://en.wikipedia.org/wiki/Cosmin_Radu (World Class Water Polo player)
