@@ -17,3 +17,21 @@
 Our Team on NASA Space Challenge Website
 
 https://www.spaceappschallenge.org/2023/find-a-team/modularity/
+
+
+## Project Modularity
+
+### 1. High-Level Summary
+N/A
+### 2. Project Demo
+N/A
+### 3. Final Project
+N/A
+### 4. Project Details
+N/A
+### 5. Use of Artificial Intelligence
+N/A
+### 6. Space Agency Data
+N/A
+### 7. References
+N/A
