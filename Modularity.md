@@ -40,9 +40,9 @@ The world is facing many big challenges like climate change, water insecurity, a
 ### 1. High-Level Summary
 N/A
 
-* 001% (Healthy) Human (Normal)
-* 010% High Performance (Athlete)
-* 100% Future Astronaut
+* 00**1**% (Healthy) Human (Normal)
+* 0**10**% High Performance (Athlete)
+* **100**% Future Astronaut
 
 Our plan is to advance from (0)10% to (0)12% in the space journey and refine our smart living model to be increasingly suited for space-living challenges.
 
