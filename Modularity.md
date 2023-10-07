@@ -50,6 +50,9 @@ We hope that by incorporating new technologies, we can reduce the total weight f
 
 ### 2. Project Demo
 N/A
+
+http://194.99.21.224:8504/
+
 ### 3. Final Project
 N/A
 ### 4. Project Details
