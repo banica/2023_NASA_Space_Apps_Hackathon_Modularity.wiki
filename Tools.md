@@ -17,3 +17,9 @@ O7y3I=oO&3m"
 
 https://www.jetadmin.io/ (Graphics)
 
+
+
+1. https://www.gmon.eu/ (Health Monitor - Tanita Test)
+2. https://www.kitmanlabs.com/platform/performance-medicine (High Performance Athlete Software)
+
+
