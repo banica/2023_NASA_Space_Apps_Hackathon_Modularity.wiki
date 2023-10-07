@@ -39,6 +39,15 @@ The world is facing many big challenges like climate change, water insecurity, a
 
 ### 1. High-Level Summary
 N/A
+
+001% (Healthy) Human (Normal)
+010% High Performance (Athlete)
+100% Future Astronaut
+
+Our plan is to advance from (0)10% to (0)12% in the space journey and refine our smart living model to be increasingly suited for space-living challenges.
+
+We hope that by incorporating new technologies, we can reduce the total weight from 3.5t to approximately 1.2t, making it not only more practical for Moon missions but also lighter on Earth.
+
 ### 2. Project Demo
 N/A
 ### 3. Final Project
