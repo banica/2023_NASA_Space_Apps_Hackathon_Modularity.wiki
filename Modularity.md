@@ -11,7 +11,7 @@
 
 ## Slogan
 
-(Ultra) Smart Living (Lab) for Future Astronauts on Earth
+**(Ultra) Smart Living (Lab) for Future Astronauts on Earth**
 
 ## Github
 
