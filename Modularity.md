@@ -4,9 +4,8 @@
 - Ola Sawicka Green
 - Adrian Buzatu
 - Georgian Ciurdas
-- Luiza Gao
 - Marian Banica
-- John Agbanusi (pending)
+
 
 ## Github
 
