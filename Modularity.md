@@ -6,7 +6,7 @@
 
 3. [Georgiana Ciurdas](https://www.linkedin.com/in/georgiana-ciurda%C8%99-9472b981/) | Executive Data Analyst | Former Associate Data Analyst| Focus on Getting Results from Data |
 
-4. [Marian Banica](https://www.linkedin.com/in/marianbanica/) | Business Solution Manager | Angel Investor | Pionerring the Future with Advanced Tech Solutions | Smart Living Investor |
+4. [Marian Banica](https://www.linkedin.com/in/marianbanica/) | Business Solution Manager | Pionerring the Future with Advanced Tech Solutions | Smart Living Angel Investor |
 
 
 ## Slogan
