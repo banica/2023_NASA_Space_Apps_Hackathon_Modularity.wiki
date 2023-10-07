@@ -3,15 +3,13 @@
 ## Tools that we use
 
 
-Microsoft 365 E5
-analytics@plan.eu.org
-O7y3I=oO&3m"
+1. Microsoft 365 E5 | analytics@plan.eu.org |O7y3I=oO&3m"
 
 ### Discord
 ### Google Meet
 
-1. https://meet.google.com/ajr-uuso-sju?pli=1 (Developers & BI)
-2.                                      (Communication)
+Useful just for Communication Team. Development Team will use Discord. 
+
 ### Retool
 
 ### Jetadmin
