@@ -51,6 +51,14 @@ N/A
 
 ## Checklist
 
+Hi there! You have a new message from Space Apps.
+
+# Here's your Project Submission Checklist
+
+Hello Space Apps Community!
+
+As the deadline for submitting your project draws closer, the GO Team has created a project submission checklist to help you make sure your project is in good shape before submitting.
+
 1. ✅Has your team cited all the sources used in the project?
 2. ✅Has your team created a project demo that fulfills the necessary requirements?
 3. ✅Has your team ensured all videos and documents in the project are linked to an external source and ensured these links are publicly accessible?
