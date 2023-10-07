@@ -25,8 +25,7 @@ https://www.spaceappschallenge.org/2023/find-a-team/modularity/
 
 ## Challenge
 
-Challenge:
-Mapping Data for Societal Benefit
+**Challenge: Mapping Data for Societal Benefit**
 
 The world is facing many big challenges like climate change, water insecurity, and diseases; addressing these challenges in innovative ways requires interdisciplinary research using data from multiple sources. Many U.S. government agencies have substantial archives of high-quality, freely available data, but these archives can be difficult to navigate. Your challenge is to design a platform to explore open data that is available from NASA and other federal data repositories or to improve the functionality of an existing such platform, and then demonstrate how your solution can be applied to an area of study that has significant societal benefits (e.g., environmental justice, ecological conservation, or human health).
 
