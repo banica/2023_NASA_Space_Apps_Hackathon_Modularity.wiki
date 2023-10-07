@@ -1,8 +1,8 @@
 ## Team Members
 
+- [Adrian Buzatu](https://adrianbuzatu.com) | Former Researher@CERN, Geneve and FermiLab (Canada) | Data Scientist | Working in the team that won the Nobel Prize for Physics in 2013  | https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics 
+- Ola Sawicka Green |
 
-- Ola Sawicka Green
-- Adrian Buzatu
 - Georgian Ciurdas
 - Marian Banica
 
