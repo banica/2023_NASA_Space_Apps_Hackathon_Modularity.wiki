@@ -9,7 +9,7 @@ O7y3I=oO&3m"
 ### Discord
 ### Google Meet
 
-1. https://meet.google.com/qgt-sfkj-xsm (Developers & BI)
+1. https://meet.google.com/ajr-uuso-sju?pli=1 (Developers & BI)
 2.                                      (Communication)
 ### Retool
 
