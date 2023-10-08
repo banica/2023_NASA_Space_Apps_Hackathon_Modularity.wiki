@@ -95,7 +95,7 @@ The power of AI in Modularity doesn't just stop at understanding; it **actively 
 
 Beyond general patterns, Modularity's AI system offers **personalized recommendations tailored to each resident**. Recognizing prolonged stress levels, for example, it might suggest guided meditation sessions, relaxation techniques, or even changes in room ambiance. 
 
-**Nutritional recommendations can be given based on tracked dietary habits and health needs, guiding residents toward a healthier lifestyle. **
+**Nutritional recommendations can be given based on tracked dietary habits and health needs, guiding residents toward a healthier lifestyle.**
 
 Furthermore, using gathered data, it can suggest **educational content or mindset-enhancing resources, ensuring personal growth and holistic well-being.**
 
