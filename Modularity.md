@@ -56,14 +56,14 @@ http://194.99.21.224:8504/
 ### 3. Final Project
 N/A
 
-1. Scale 1:100 (Normal) Human
+**1. Scale 1:100 (Normal) Human**
 
 - Mobile Tiny House on Wheels
 - Modular Design
 - Multi-functional Furniture
 - Energy-Efficient Living Space
 
-2. Scale 1:10 High Performance (Human) Athlete
+**2. Scale 1:10 High Performance (Human) Athlete**
 
 - Automatized System
 - AI Human Companions (Robots like Pepper - Softbank)
@@ -71,12 +71,13 @@ N/A
 - AI Human Behavior Learning, Optimization and Personalization
 - (Remote) Healthcare (Telemedicine) System
 
-3. Scale 1:1 Future Astronaut
+**3. Scale 1:1 Future Astronaut**
 
 - Food Production
 - Adaptability
 - Predictive (Field) Service
 - Maintenance without Human Workforce
+- 3D Printed/Built without Human Workforce 
 
 
 
@@ -112,6 +113,7 @@ N/A
 - Hight Performance Athlete Software | https://www.kitmanlabs.com/platform/performance-medicine (High Performance Athlete Software)| 
 - (Sports) Video Analysis Tool for High Performance Teams | https://www.spiideo.com/spiideo-perform |
 - Athlete Monitoring | https://www.athletemonitoring.com/| 
+- APIS Core | https://www.architectmagazine.com/technology/this-week-in-tech-russian-company-3d-prints-house-in-24-hours_o | 3D Printed House in 24 hours | https://www.youtube.com/watch?v=xktwDfasPGQ 
 
 
 ## Mentors
