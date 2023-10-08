@@ -1,10 +1,10 @@
 ## Team Members
 
-1. [Adrian Buzatu](http://adrianbuzatu.com/overview.html), [Linkedin](https://www.linkedin.com/in/adrianbuzatu/) | Former Researcher in particle physics @[CERN, Geneva](https://home.cern/), and [Fermilab, Canada](https://www.fnal.gov/) | Data Scientist | Working in the team that won the [Nobel Prize in Physics 2013](https://www.nobelprize.org/prizes/physics/2013/higgs/facts/) | 
+1. [Adrian Buzatu](https://www.linkedin.com/in/adrianbuzatu/) | Former Researcher in particle physics at [CERN, Geneva](https://home.cern/) and [Fermilab, Canada](https://www.fnal.gov/) | Worked on the Higgs boson discovery data analysis, that lead to the [Physics Nobel Prize in 2013](https://www.nobelprize.org/prizes/physics/2013/higgs/facts/) | [TEDx on Higgs boson](https://www.youtube.com/watch?v=9zb5rtVaPK4&t=49s) | [Science outreach](http://adrianbuzatu.com/overview.html) | Currently Staff Data Scientist at Tier Mobility, Berlin, leading the AI data product that optimises micromobility fleet operations
 
-2. [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/) | Former Executive Communication Manager in Asia (including Malaysia, Mynammar,Cambodia and Kazahstan) | Co-Organizer of 2023, [Automatica, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
+2. [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/) | Former Executive Communication Manager in Asia (including Malaysia, Mynammar, Cambodia and Kazahstan) | Co-Organizer of [Automatica 2023, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
 
-3. [Georgiana Ciurdas](https://www.linkedin.com/in/georgiana-ciurda%C8%99-9472b981/) | Executive Data Analyst | Former Associate Data Analyst| Focus on Getting Results from Data |
+3. [Georgiana Ciurdas](https://www.linkedin.com/in/georgiana-ciurda%C8%99-9472b981/) | Executive Data Analyst | Data Storytelling with Interactive Visualisations |
 
 4. [Marian Banica](https://www.linkedin.com/in/marianbanica/) | Business Solution Manager | Pionerring the Future with Advanced Tech Solutions | Smart Living (Angel) Investor |
 
