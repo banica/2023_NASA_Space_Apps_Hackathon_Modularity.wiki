@@ -61,14 +61,21 @@ Input data: [NASA data from The Power project](https://power.larc.nasa.gov). For
 
 ![Solar_monthly](https://github.com/banica/2023_NASA_Space_Apps_Hackathon_Modularity/assets/33008499/89dad717-71a4-497d-ae88-7a78adebe6b6)
 
+** Data Analytics for Human Health Paramaters **
 
-http://194.99.21.224:8504/
+Monitoring of health parameter improvement: http://194.99.21.224:8504/
 
-- [Georgiana Ciurdas] Power BI Dashboard/s
-- [Adrian Buzatu] Issue #6 (English Explanations)
+Input data: simulating the improvement in health parameters starting from the real health data of a person that is reducing weight as living more healthly. 
+
+![Streamlit_Dashboard](https://github.com/banica/2023_NASA_Space_Apps_Hackathon_Modularity/assets/33008499/1b38200b-f49f-4689-b359-6f9acbf34ec4)
+
+Then analysis of the same health parameter data in [an interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjAzMWUxOGMtNzUxZS00ODRkLWI3MGYtMWUxNWEwY2EyZTQ4IiwidCI6IjA4OGNhMzI3LTQ1YjktNDE4Ni1iMGRhLWNmM2QzYmUzYzc1YSIsImMiOjl9)
+
+![PowerBI_Dashboard](https://github.com/banica/2023_NASA_Space_Apps_Hackathon_Modularity/assets/33008499/fc0bac16-26e4-4ef8-953d-b208576f3341)
 
 ### 3. Final Project
-N/A
+
+Thanks to health monitoring in three stages of smart housing, a human can go from regular health to althlete level and then to astronaut level.
 
 **1. Scale 1:100 (Normal) Human**
 
