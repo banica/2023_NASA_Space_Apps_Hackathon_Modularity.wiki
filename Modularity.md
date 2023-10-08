@@ -54,7 +54,7 @@ We hope that by incorporating new technologies, we can reduce the total weight f
 http://194.99.21.224:8504/
 
 - [Georgiana Ciurdas] Power BI Dashboard/s
-- [Adrian Buzatu] #6
+- [Adrian Buzatu] Issue #6 (English Explanations)
 
 ### 3. Final Project
 N/A
