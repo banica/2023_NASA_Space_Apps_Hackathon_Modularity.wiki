@@ -121,7 +121,7 @@ N/A
 - (Sports) Video Analysis Tool for High Performance Teams | https://www.spiideo.com/spiideo-perform |
 - Athlete Monitoring | https://www.athletemonitoring.com/| 
 - APIS Core | https://www.architectmagazine.com/technology/this-week-in-tech-russian-company-3d-prints-house-in-24-hours_o | 3D Printed House in 24 hours | https://www.youtube.com/watch?v=xktwDfasPGQ 
-
+- Cardiomedive | https://www.youtube.com/watch?v=AHau0pYOOhg | Telemedicine System (Cardiology)
 
 ## Mentors
 
