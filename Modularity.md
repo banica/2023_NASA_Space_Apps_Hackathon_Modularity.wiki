@@ -58,7 +58,6 @@ N/A
 ### 4. Project Details
 N/A
 ### 5. Use of Artificial Intelligence
-N/A
 
 Modularity, the (Ultra) Smart Living Lab for Future Astronauts on Earth is using Artificial Intelligence (AI) to simplify and enhance the life of its inhabitants. This isn't just about controlling lights or adjusting thermostats; the AI integration in Modularity goes several layers deeper, truly aiming to understand and work symbiotically with its human counterparts.
 
