@@ -69,7 +69,8 @@ N/A
 - AI Human Companions (Robots like Pepper - Softbank)
 - Daily ML (Machine Learning) 
 - AI Human Behavior Learning, Optimization and Personalization
--
+- (Remote) Healthcare (Telemedicine) System
+
 3. Scale 1:1 Future Astronaut
 
 - Food Production
@@ -106,6 +107,8 @@ N/A
 
 - Tiny House on Wheels | https://www.rnz.co.nz/news/business/481959/what-s-stopping-tiny-houses-from-helping-solve-housing-crisis
 - Geodesic Dome | https://en.wikipedia.org/wiki/Geodesic_dome
+- Cardiomedive | https://cardiomedive.eu/#/ | Telemedicine Platform for heart disease management |
+- 
 
 ## Mentors
 
