@@ -1,6 +1,6 @@
 ## Team Members
 
-1. [Adrian Buzatu](http://adrianbuzatu.com/overview.html) | Former Researher@[CERN](https://home.cern/), Geneve and [Fermilab](https://www.fnal.gov/) (Canada) | Data Scientist | Working in the team that won the [Nobel Prize in Physics 2013](https://www.nobelprize.org/prizes/physics/2013/higgs/facts/) | 
+1. [Adrian Buzatu](http://adrianbuzatu.com/overview.html), [Linkedin](https://www.linkedin.com/in/adrianbuzatu/) | Former Researcher in particle physics @[CERN, Geneva](https://home.cern/), and [Fermilab, Canada](https://www.fnal.gov/) | Data Scientist | Working in the team that won the [Nobel Prize in Physics 2013](https://www.nobelprize.org/prizes/physics/2013/higgs/facts/) | 
 
 2. [Ola Sawicka Green](https://www.linkedin.com/in/olasawicka/) | Former Executive Communication Manager in Asia (including Malaysia, Mynammar,Cambodia and Kazahstan) | Co-Organizer of 2023, [Automatica, Munich, Germany](https://automatica-munich.com/en/), the leading exhibition for Smart Automation and Robotics |
 
