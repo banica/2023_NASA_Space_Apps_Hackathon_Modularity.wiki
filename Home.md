@@ -51,7 +51,16 @@ We hope that by incorporating new technologies, we can reduce the total weight f
 1. https://r4i.wistia.com/medias/ft2ifvsgln | What is a Smart Home? (Human vs Robot)
 2. https://r4i.wistia.com/medias/isjoiikwt9 | (Ultra) Smart Living (Lab)
 
-**Data Analysis**
+**Data Analysis for solar energy production for smart houses**
+
+Interactive simulation of solar energy production: http://194.99.21.224:8504/
+
+Input data: [NASA data from The Power project](https://power.larc.nasa.gov). For a given location on Earth (lat/lng) and the time of the year, the solar radiation deposition is known. From this the energy production at every hour for a typical house solar panel is calculated. User inputs can define the type of solar pannels, and the uncertainty considered in the simulation. Aggregations are performed for daily, monthly or yearly sums.
+
+![Solar_hourly](https://github.com/banica/2023_NASA_Space_Apps_Hackathon_Modularity/assets/33008499/3bb4da11-9b87-4f39-9f59-3b79f233b1ee)
+
+![Solar_monthly](https://github.com/banica/2023_NASA_Space_Apps_Hackathon_Modularity/assets/33008499/89dad717-71a4-497d-ae88-7a78adebe6b6)
+
 
 http://194.99.21.224:8504/
 
