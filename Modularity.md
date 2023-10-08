@@ -25,13 +25,7 @@ https://www.spaceappschallenge.org/2023/find-a-team/modularity/
 
 The world is facing many big challenges like climate change, water insecurity, and diseases; addressing these challenges in innovative ways requires interdisciplinary research using data from multiple sources. Many U.S. government agencies have substantial archives of high-quality, freely available data, but these archives can be difficult to navigate. Your challenge is to design a platform to explore open data that is available from NASA and other federal data repositories or to improve the functionality of an existing such platform, and then demonstrate how your solution can be applied to an area of study that has significant societal benefits (e.g., environmental justice, ecological conservation, or human health).
 
-## Presentation Videos
 
-
-#Videos
-
-1. https://r4i.wistia.com/medias/ft2ifvsgln | What is a Smart Home? (Human vs Robot)
-2. https://r4i.wistia.com/medias/isjoiikwt9 | (Ultra) Smart Living (Lab)
 
 ## Outline 
 
@@ -49,7 +43,14 @@ Our plan is to advance from (0)10% to (0)12% in the space journey and refine our
 We hope that by incorporating new technologies, we can reduce the total weight from 3.5t to approximately 1.2t, making it not only more practical for Moon missions but also lighter on Earth.
 
 ### 2. Project Demo
-N/A
+
+#### Presentation Videos
+
+
+#### Videos
+
+1. https://r4i.wistia.com/medias/ft2ifvsgln | What is a Smart Home? (Human vs Robot)
+2. https://r4i.wistia.com/medias/isjoiikwt9 | (Ultra) Smart Living (Lab)
 
 http://194.99.21.224:8504/
 
