@@ -49,7 +49,8 @@ We hope that by incorporating new technologies, we can reduce the total weight f
 1. https://r4i.wistia.com/medias/ft2ifvsgln | What is a Smart Home? (Human vs Robot)
 2. https://r4i.wistia.com/medias/isjoiikwt9 | (Ultra) Smart Living (Lab)
 
-** Data Analysis **
+**Data Analysis**
+
 http://194.99.21.224:8504/
 
 ### 3. Final Project
