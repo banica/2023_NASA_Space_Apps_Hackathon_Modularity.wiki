@@ -161,3 +161,17 @@ Please submit your ideas, even if you didn’t get very far into building them! 
 Happy Hacking!
 
 The Space Apps GO Team 🚀
+
+## Our Presentation
+
+https://docs.google.com/presentation/d/e/2PACX-1vSuo3dzf_Gk-vCwVI_F_wzPqzmx1v6PlissDDgnke5YRvvHsrKLKKzWVdl4OUuzt3XryfUq7AcYpEva/pub?start=false&loop=false&delayms=3000 (Google Slides)
+
+https://docs.google.com/document/d/e/2PACX-1vSuAruRpFInhsxuwv0hCRRmO_LZMXZLygqWhTheEg1eYv8vULfFyqsNXdZW7Odam44tvX2k0Wa_bKNe/pub (Google Docs)
+
+## Online Agenda (2023 NASA Space Apps Challenge Cluj Napoca)
+
+- https://www.canva.com/design/DAFwNTT5Ejk/bKE7a9GTsVHOnB5kK-tJOw/view?utm_content=DAFwNTT5Ejk
+- https://portermetrics.com/en/templates/ (Free Google Looker Studio Templates) (Mentor Stefan Iorgulescu)
+- https://lookerstudio.google.com/u/0/navigation/templates (Mentor Stefan Iorgulescu)
+
+
