@@ -124,6 +124,11 @@ N/A
 - Athlete Monitoring | https://www.athletemonitoring.com/| 
 - APIS Core | https://www.architectmagazine.com/technology/this-week-in-tech-russian-company-3d-prints-house-in-24-hours_o | 3D Printed House in 24 hours | https://www.youtube.com/watch?v=xktwDfasPGQ 
 - Cardiomedive | https://www.youtube.com/watch?v=AHau0pYOOhg | Telemedicine System (Cardiology)
+- Multifunctional Furniture | https://www.commonfloor.com/guide/tag/multifunctional-furniture-for-small-spaces|
+- Geodesic Dome | https://thunder-domes.com/cdn/shop/files/allcropped3v_1024x1024.png |
+- Geodesic Dome | https://en.wikipedia.org/wiki/Geodesic_dome#/media/File:Long_Island_Green_Dome.jpg
+
+
 
 ## Mentors
 
