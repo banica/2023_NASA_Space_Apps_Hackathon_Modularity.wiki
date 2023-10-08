@@ -34,7 +34,8 @@ The world is facing many big challenges like climate change, water insecurity, a
 ### Project Modularity
 
 ### 1. High-Level Summary
-N/A
+
+#### Version 1.x
 
 * 00**1**% (Healthy) Human (Normal)
 * 0**10**% High Performance (Athlete)
@@ -43,6 +44,14 @@ N/A
 Our plan is to advance from (0)10% to (0)12% in the space journey and refine our smart living model to be increasingly suited for space-living challenges.
 
 We hope that by incorporating new technologies, we can reduce the total weight from 3.5t to approximately 1.2t, making it not only more practical for Moon missions but also lighter on Earth.
+
+#### Version 2.x (Final)
+
+The challenge we try to solve is Mapping Data for Societal Benefit. We solve this by creating a Digital Twin of our existing tiny house on wheels in order to be optimized for living conditions on the Moon. In this way we optimize the process and we create a better product also for living on Earth. 
+
+Why is important? We solve many living issues like problems of overcrowded cities or not very smart way of living taking in consideration that most of the people are working long time (10+ years) in order to afford a living place.
+
+
 
 ### 2. Project Demo
 
