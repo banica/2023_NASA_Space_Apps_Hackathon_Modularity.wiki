@@ -53,6 +53,9 @@ We hope that by incorporating new technologies, we can reduce the total weight f
 
 http://194.99.21.224:8504/
 
+- [Georgiana Ciurdas] Power BI Dashboard/s
+- [Adrian Buzatu] #6
+
 ### 3. Final Project
 N/A
 
@@ -103,7 +106,11 @@ In essence, Modularity's advanced use of AI goes beyond mere convenience. It's a
 
 
 ### 6. Space Agency Data
+
 N/A
+
+- [Space Agency Data for KPIs of Astronauts that are living on the Moon]
+
 ### 7. References
 
 - Tiny House on Wheels | https://www.rnz.co.nz/news/business/481959/what-s-stopping-tiny-houses-from-helping-solve-housing-crisis
