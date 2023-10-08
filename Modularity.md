@@ -55,6 +55,30 @@ http://194.99.21.224:8504/
 
 ### 3. Final Project
 N/A
+
+1. Scale 1:100 (Normal) Human
+
+- Mobile Tiny House on Wheels
+- Modular Design
+- Multi-functional Furniture
+- Energy-Efficient Living Space
+
+2. Scale 1:10 High Performance (Human) Athlete
+
+- Automatized System
+- AI Human Companions (Robots like Pepper - Softbank)
+- Daily ML (Machine Learning) 
+- AI Human Behavior Learning, Optimization and Personalization
+-
+3. Scale 1:1 Future Astronaut
+
+- Food Production
+- Adaptability
+- Predictive (Field) Service
+- Maintenance without Human Workforce
+
+
+
 ### 4. Project Details
 N/A
 ### 5. Use of Artificial Intelligence
