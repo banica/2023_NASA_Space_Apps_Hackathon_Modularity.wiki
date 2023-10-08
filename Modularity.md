@@ -60,14 +60,21 @@ N/A
 ### 5. Use of Artificial Intelligence
 N/A
 
+Modularity, the (Ultra) Smart Living Lab for Future Astronauts on Earth is using Artificial Intelligence (AI) to simplify and enhance the life of its inhabitants. This isn't just about controlling lights or adjusting thermostats; the AI integration in Modularity goes several layers deeper, truly aiming to understand and work symbiotically with its human counterparts.
 
-In the groundbreaking Modularity house, Artificial Intelligence (AI) takes center stage, aiming not just to simplify but also to enhance the life of its inhabitants. This isn't just about controlling lights or adjusting thermostats; the AI integration in Modularity goes several layers deeper, truly aiming to understand and work symbiotically with its human counterparts.
+At the core, AI's primary focus is **deciphering human behavior**. 
 
-At the core, AI's primary focus is deciphering human behavior. By comprehensively monitoring and analyzing daily patterns, activities, and habits, the system gains a clear insight into each individual's routines and preferences. The power of AI in Modularity doesn't just stop at understanding; it actively seeks to optimize human behavior. For instance, if it recognizes irregular sleep patterns, it may adjust the room's lighting and temperature or even play soothing sounds to encourage healthier sleep.
+By comprehensively **monitoring and analyzing daily patterns, activities, and habits**, the system gains a **clear insight into each individual's routines and preferences**. 
 
-Beyond general patterns, Modularity's AI system offers personalized recommendations tailored to each resident. Recognizing prolonged stress levels, for example, it might suggest guided meditation sessions, relaxation techniques, or even changes in room ambiance. Nutritional recommendations can be given based on tracked dietary habits and health needs, guiding residents toward a healthier lifestyle. Furthermore, using gathered data, it can suggest educational content or mindset-enhancing resources, ensuring personal growth and holistic well-being.
+The power of AI in Modularity doesn't just stop at understanding; it **actively seeks to optimize human behavior**. For instance, if it recognizes irregular sleep patterns, it may adjust the room's lighting and temperature or even play soothing sounds to encourage **healthier living**.
 
-In essence, Modularity's advanced use of AI goes beyond mere convenience. It's about crafting a living space that is truly responsive, a space that understands, advises, and evolves with its inhabitants. The home becomes more than just walls and a roof; it becomes an active participant in the wellness and growth of those living inside.
+Beyond general patterns, Modularity's AI system offers **personalized recommendations tailored to each resident**. Recognizing prolonged stress levels, for example, it might suggest guided meditation sessions, relaxation techniques, or even changes in room ambiance. 
+
+**Nutritional recommendations can be given based on tracked dietary habits and health needs, guiding residents toward a healthier lifestyle. **
+
+Furthermore, using gathered data, it can suggest **educational content or mindset-enhancing resources, ensuring personal growth and holistic well-being.**
+
+In essence, Modularity's advanced use of AI goes beyond mere convenience. It's about crafting a living space that is truly responsive, **a space that understands, advises, and evolves with its inhabitants.** The home becomes more than just walls and a roof; it becomes an active participant in the wellness and growth of those living inside.
 
 
 ### 6. Space Agency Data
