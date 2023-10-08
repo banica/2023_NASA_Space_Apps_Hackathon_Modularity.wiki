@@ -103,7 +103,9 @@ In essence, Modularity's advanced use of AI goes beyond mere convenience. It's a
 ### 6. Space Agency Data
 N/A
 ### 7. References
-N/A
+
+- Tiny House on Wheels | https://www.rnz.co.nz/news/business/481959/what-s-stopping-tiny-houses-from-helping-solve-housing-crisis
+- Geodesic Dome | https://en.wikipedia.org/wiki/Geodesic_dome
 
 ## Mentors
 
