@@ -108,7 +108,11 @@ N/A
 - Tiny House on Wheels | https://www.rnz.co.nz/news/business/481959/what-s-stopping-tiny-houses-from-helping-solve-housing-crisis
 - Geodesic Dome | https://en.wikipedia.org/wiki/Geodesic_dome
 - Cardiomedive | https://cardiomedive.eu/#/ | Telemedicine Platform for heart disease management |
-- 
+- Health Monitor (System) - Tanita Test |https://www.gmon.eu/ (Health Monitor - Tanita Test)
+- Hight Performance Athlete Software | https://www.kitmanlabs.com/platform/performance-medicine (High Performance Athlete Software)| 
+- (Sports) Video Analysis Tool for High Performance Teams | https://www.spiideo.com/spiideo-perform |
+- Athlete Monitoring | https://www.athletemonitoring.com/| 
+
 
 ## Mentors
 
