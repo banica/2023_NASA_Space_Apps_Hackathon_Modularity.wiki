@@ -1,3 +1,5 @@
+# Modularity
+
 ## Team Members
 
 1. [Adrian Buzatu](https://www.linkedin.com/in/adrianbuzatu/) | Former Researcher in particle physics at [CERN, Geneva](https://home.cern/) and [Fermilab, Canada](https://www.fnal.gov/) | Worked on the Higgs boson discovery data analysis, that lead to the [Physics Nobel Prize in 2013](https://www.nobelprize.org/prizes/physics/2013/higgs/facts/) | [TEDx on Higgs boson](https://www.youtube.com/watch?v=9zb5rtVaPK4&t=49s) | [Science outreach](http://adrianbuzatu.com/overview.html) | Currently Staff Data Scientist at Tier Mobility, Berlin, leading the AI data product that optimises micromobility fleet operations
